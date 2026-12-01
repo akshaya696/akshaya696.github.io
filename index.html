@@ -1,25 +1,392 @@
 
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Login Page</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>D. Akshaya Prasanthi | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    background: #121a2e;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #65e0c1;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #65e0c1;
+}
+
+section {
+    padding: 70px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #8b9cff;
+}
+
+.hero p {
+    color: #aab6cf;
+    max-width: 600px;
+}
+
+.tagline {
+    color: #65e0c1;
+    font-weight: bold;
+}
+
+.profile {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #65e0c1, #8b9cff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #0b1020;
+    font-size: 55px;
+    font-weight: bold;
+}
+
+button, .btn {
+    background: #8b9cff;
+    color: #0b1020;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+button:hover, .btn:hover {
+    background: #65e0c1;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #8b9cff;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #121a2e;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #26334d;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #65e0c1;
+}
+
+.card h3 {
+    color: #65e0c1;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aab6cf;
+}
+
+.skills span {
+    display: inline-block;
+    background: #202d49;
+    color: #65e0c1;
+    padding: 8px 14px;
+    margin: 7px;
+    border-radius: 20px;
+}
+
+.goals {
+    background: #121a2e;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.goals p {
+    margin: 12px 0;
+    color: #aab6cf;
+}
+
+.contact {
+    text-align: center;
+}
+
+footer {
+    background: #121a2e;
+    padding: 20px;
+    text-align: center;
+    color: #aab6cf;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .profile {
+        width: 160px;
+        height: 160px;
+        font-size: 40px;
+    }
+}
+</style>
 </head>
+
 <body>
 
-    <h1>Login Page</h1>
+<header>
+    <div class="logo">AKSHAYA.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#goals">Goals</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-    <form>
-        <label>Username:</label>
-        <input type="text" placeholder="Enter Username">
-        <br><br>
+<!-- HOME SECTION -->
+<section class="hero" id="home">
+    <div>
+        <p class="tagline">B.TECH CSE STUDENT | SECTION 9</p>
 
-        <label>Password:</label>
-        <input type="password" placeholder="Enter Password">
-        <br><br>
+        <h1>Hello, I'm<br>
+        <span>D. Akshaya Prasanthi</span></h1>
 
-        <input type="submit" value="Login">
-        <input type="reset" value="Clear">
-    </form>
+        <p>
+            First-year Computer Science and Engineering student
+            at Vignan University, Guntur. I am passionate about
+            technology, creativity and continuous learning.
+        </p>
+
+        <a href="#about" class="btn">Explore My Profile</a>
+    </div>
+
+    <div class="profile">DP</div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="container">
+        <div class="card">
+            <h3>Who Am I?</h3>
+            <p>
+                My name is D. Akshaya Prasanthi. I am currently
+                pursuing B.Tech first year in Computer Science
+                and Engineering at Vignan University, Guntur.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>My Personality</h3>
+            <p>
+                I believe in learning through experience.
+                I want to improve my communication skills,
+                technical knowledge and confidence through
+                practical projects and continuous learning.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Additional Achievement</h3>
+            <p>
+                I have completed English Shorthand Lower
+                with First Division.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION SECTION -->
+<section id="education">
+    <h2>My Education</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>B.Tech</h3>
+            <p>Vignan University, Guntur</p>
+            <p>Computer Science and Engineering</p>
+            <p>First Year | Section 9</p>
+        </div>
+
+        <div class="card">
+            <h3>Intermediate</h3>
+            <p>Sri Chaitanya Junior College</p>
+            <p>Machilipatnam</p>
+            <p>Marks: 982 / 1000</p>
+        </div>
+
+        <div class="card">
+            <h3>Schooling</h3>
+            <p>Nirmal High School</p>
+            <p>Machilipatnam, Krishna District</p>
+            <p>Marks: 568</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills">
+    <h2>My Skills & Learning</h2>
+
+    <div class="card">
+        <h3>Currently Learning</h3>
+
+        <div class="skills">
+            <span>C Programming</span>
+            <span>Python</span>
+            <span>APIs</span>
+            <span>Automation</span>
+            <span>Web Development</span>
+            <span>Developer Tools</span>
+        </div>
+    </div>
+
+    <br>
+
+    <div class="card">
+        <h3>Personal Development</h3>
+
+        <div class="skills">
+            <span>Communication</span>
+            <span>Problem Solving</span>
+            <span>Creativity</span>
+            <span>Practical Learning</span>
+            <span>Teamwork</span>
+        </div>
+    </div>
+</section>
+
+<!-- GOALS SECTION -->
+<section id="goals">
+    <h2>My Future Goals</h2>
+
+    <div class="goals">
+        <p>01. Improve my programming skills in C and Python.</p>
+
+        <p>02. Learn web development and API integration.</p>
+
+        <p>03. Explore automation and artificial intelligence.</p>
+
+        <p>04. Develop AI chatbots and voice assistants.</p>
+
+        <p>05. Improve my communication and presentation skills.</p>
+
+        <p>06. Build real-world projects and gain practical experience.</p>
+
+        <p>07. Continuously improve myself in both technology and personality.</p>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+    <div class="contact">
+        <h2>Let's Connect!</h2>
+
+        <p>
+            I am excited to learn new technologies,
+            explore innovative ideas and build useful projects.
+        </p>
+
+        <button onclick="showMessage()">Say Hello!</button>
+
+        <p id="message"></p>
+    </div>
+</section>
+
+<footer>
+    <p>© <span id="year"></span> D. Akshaya Prasanthi | Personal Portfolio</p>
+    <p>Learning Today, Building Tomorrow.</p>
+</footer>
+
+<script>
+    // Welcome message
+    function showMessage() {
+        document.getElementById("message").innerHTML =
+        "Thank you for visiting my portfolio!";
+    }
+
+    // Automatically display current year
+    document.getElementById("year").innerHTML =
+        new Date().getFullYear();
+</script>
 
 </body>
 </html>
